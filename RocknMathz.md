@@ -1,4 +1,3 @@
-# RocknMathz
 ## 1. Storyline of the Game
 The game is designed for young children, primarily ages 7 to 10. The player takes on the role of a young hero named Tari, a curious and brave child from the village of Oracle. One day, an ancient and powerful artifact known as the Faceless Void steals the Stone-Remnant. Without the Stone-Remnant, time in the village begins to unravel: clocks stop, seasons mix up, and the villagers are trapped in loops of endless repetition!
 
