@@ -5,7 +5,7 @@ The game is designed for young children, primarily ages 7 to 10. The player take
 Tari must restore the Stone-Remnant by answering multiplication questions correctly. The only way to defeat the Faceless Void and restore the Stone-Remnant is to master multiplication.
 
 ### Levels
-The game has three levels. Each level takes place in a different part of the world of Oracle, where Tari faces increasingly challenging multiplication questions. To defeat the Faceless Void and restore the flow of time, Tari (the player) must solve multiplication problems as quickly as possible to progress through each level.
+The game has four levels. Each level takes place in a different part of the world of Oracle, where Tari faces increasingly challenging multiplication questions. To defeat the Faceless Void and restore the flow of time, Tari (the player) must solve multiplication problems as quickly as possible to progress through each level.
 
 As Tari completes each level, they earn coins. Players can use these coins to unlock hints during particularly tricky multiplication challenges. Hints include:
 
@@ -22,6 +22,58 @@ Additionally, the use of a calming yet energising soundtrack, such as soft rock 
 By integrating these core features, the game effectively supports young players in mastering multiplication concepts while ensuring the learning process remains enjoyable and engaging.
 
 **The hint system encourages strategic use of resources, rewarding players who tackle challenges independently but offering help when needed.**
+
+# Features/Requirements
+
+## Game Features
+1. **Engaging Narrative**
+* Adventure-based storyline with an educational twist.
+2. **Progressive Difficulty Levels**
+* Four unique levels with increasingly challenging multiplication problems.
+3. **Reward System**
+* Coins awarded for correct answers, which can be used for hints.
+4. **Hints**
+* Partial answers and clues available for tricky multiplication challenges.
+5. **Time-Sensitive Gameplay**
+* Players must solve problems quickly to progress and defeat enemies.
+6. **Soft Rock Instrumentals**
+* Background music enhances focus and engagement during gameplay.
+7. **Local Gameplay**
+* Designed for local play without the need for internet connectivity.
+
+## Requirements
+1. **Target Audience:**
+* Children aged 7–10 years.
+2. **Platform:**
+* Cross-platform compatibility (web or mobile).
+3. **Input:**
+* Keyboard or touch interaction for answering questions.
+4. **Learning Objective:**
+* Improve multiplication skills in a fun, engaging way.
+
+# Design Documentation
+## Level Design
+**Level 1: The Forest of Time**
+* **Objective:** Solve basic multiplication problems (1-5 times table)
+* **Challenge:** Timed questions with single-digit results
+* **Reward:** 5 coins per correct answer
+
+**Level 2: The Desert of Hours**
+* **Objective:** Solve intermediate problems (6-10 times table)
+* **Challenge:** Multi-step problems, slightly fast timer
+* **Reward:** 10 coins per correct answer
+
+**Level 3: The Cave of Ticks**
+* **Objective:** Solve advanced problems (11-12 times table)
+* **Challenge:** Problem with two-digit products under high-time pressure
+* **Reward:** 15 coins per correct answer
+
+**Level 4: The Void Realm**
+* **Objective:** Master mixed multiplication challenges
+* **Challenge:** Complex, multi-step problem with dynamic timer
+* **Reward:** 20 coins per correct answer
+
+
 
 
 
