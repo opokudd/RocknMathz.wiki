@@ -73,6 +73,10 @@ By integrating these core features, the game effectively supports young players 
 * **Challenge:** Complex, multi-step problem with dynamic timer
 * **Reward:** 20 coins per correct answer
 
+# Testing of features
+
+
+# Evaluation of progress against features/requirements
 
 
 
