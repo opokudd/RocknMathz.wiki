@@ -45,7 +45,7 @@ By integrating these core features, the game effectively supports young players 
 1. **Target Audience:**
 * Children aged 7–10 years.
 2. **Platform:**
-* Cross-platform compatibility (web or mobile).
+* Cross-platform compatibility (Desktop or mobile).
 3. **Input:**
 * Keyboard or touch interaction for answering questions.
 4. **Learning Objective:**
