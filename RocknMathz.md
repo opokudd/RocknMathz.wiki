@@ -21,8 +21,6 @@ Additionally, the use of a calming yet energising soundtrack, such as soft rock 
  
 By integrating these core features, the game effectively supports young players in mastering multiplication concepts while ensuring the learning process remains enjoyable and engaging.
 
-**The hint system encourages strategic use of resources, rewarding players who tackle challenges independently but offering help when needed.**
-
 # Features/Requirements
 
 ## Game Features
